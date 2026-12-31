@@ -1,0 +1,119 @@
+
+cff-version: 1.2.0
+message: >-
+  If you use, reference, evaluate, or cite CryptoBOM Passport
+  in research, software development, technical documentation,
+  enterprise architecture, or other scholarly or professional
+  work, please cite this software using the metadata provided
+  in this file.
+
+title: >-
+  CryptoBOM Passport™ v0.4.0 — Proprietary Enterprise Commercial
+  Software IP: Global Cryptographic Asset Intelligence,
+  CBOM/SBOM Management, Supplier Assurance, Digital Evidence
+  Integrity and Post-Quantum Migration Management
+
+type: software
+
+authors:
+  - family-names: Mazumdar
+    given-names: Bidyut
+    orcid: "https://orcid.org/0009-0007-5615-3558"
+
+version: "0.4.0"
+
+date-released: "2026-11-16"
+
+doi: "10.5281/zenodo.24271406"
+
+url: "https://zenodo.org/records/24271406"
+
+repository-code: "https://github.com/BidyutMazumdar/CryptoBOM-Passport"
+
+abstract: >-
+  CryptoBOM Passport™ is a proprietary enterprise commercial
+  software intellectual property product designed to provide
+  structured foundations for global cryptographic asset
+  intelligence, Cryptographic Bill of Materials (CBOM)
+  management, Software Bill of Materials (SBOM) ingestion,
+  software supply-chain visibility, supplier assurance,
+  enterprise security integration, digital evidence integrity,
+  configurable cryptographic risk intelligence, and
+  post-quantum cryptographic migration management.
+
+  Version 0.4.0 is designated as a consolidated commercial
+  software engineering release incorporating documented
+  software components, implementation materials, structured
+  data resources, API and integration foundations, security
+  architecture materials, identity integration groundwork,
+  evidence verification components, operational documentation,
+  release provenance information, and package integrity records.
+
+  The software architecture encompasses cryptographic asset
+  identification and classification, CBOM/SBOM-related
+  information management, tenant-aware application foundations,
+  role-based access-control components, OpenID Connect
+  integration groundwork, SCIM resource validation,
+  WebAuthn-related policy helpers, AES-GCM envelope-encryption
+  abstraction, SHA-256 integrity fingerprinting, Ed25519
+  signature and verification components, configurable risk
+  scoring, and post-quantum migration-planning foundations.
+
+  The release provides an identifiable commercial engineering
+  baseline. Individual capabilities remain subject to their
+  documented implementation scope, supported inputs,
+  deployment configuration, integration requirements, and
+  applicable verification evidence.
+
+  This publication does not claim universal cryptographic
+  discovery, complete production integration, independently
+  certified security, completed automated post-quantum
+  migration, or external enterprise deployment acceptance.
+
+  CryptoBOM Passport™ is distributed as proprietary commercial
+  software intellectual property under rights-holder-controlled
+  licensing conditions. Commercial exploitation, production
+  deployment, modification, redistribution, sublicensing,
+  OEM distribution, and hosted-service use require separate
+  written authorization, subject to applicable law and
+  third-party intellectual property rights.
+
+keywords:
+  - CryptoBOM Passport
+  - Cryptographic Bill of Materials
+  - CBOM Management
+  - Software Bill of Materials
+  - SBOM Management
+  - Cryptographic Asset Intelligence
+  - Cryptographic Discovery
+  - Cryptographic Agility
+  - Post-Quantum Cryptography
+  - Quantum-Safe Migration
+  - Cryptographic Migration Management
+  - Software Supply-Chain Security
+  - Supplier Assurance
+  - Enterprise Cybersecurity
+  - Cryptographic Risk Intelligence
+  - Digital Evidence Integrity
+  - Digital Signature Verification
+  - Ed25519
+  - SHA-256
+  - Enterprise Security Architecture
+  - Commercial Software Intellectual Property
+
+preferred-citation:
+  type: software
+  authors:
+    - family-names: Mazumdar
+      given-names: Bidyut
+      orcid: "https://orcid.org/0009-0007-5615-3558"
+  title: >-
+    CryptoBOM Passport™ v0.4.0 — Proprietary Enterprise
+    Commercial Software IP: Global Cryptographic Asset
+    Intelligence, CBOM/SBOM Management, Supplier Assurance,
+    Digital Evidence Integrity and Post-Quantum Migration Management
+  year: 2026
+  version: "0.4.0"
+  doi: "10.5281/zenodo.24271406"
+  publisher: Zenodo
+  url: "https://zenodo.org/records/24271406"
